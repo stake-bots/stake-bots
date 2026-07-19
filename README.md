@@ -1,4 +1,4 @@
-```markdown
+
 <h1 align="center">Hi 👋, Welcome to Stake Bots</h1>
 
 <p align="center">
